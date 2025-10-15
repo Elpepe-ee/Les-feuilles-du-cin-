@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html>
+<!--trouver une série-->
+<head>
+  <!-- Basic -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <!-- Mobile Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <!-- Site Metas -->
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+  <link rel="shortcut icon" href="images/logo ciné.png" type="image/x-icon">
+
+  <title>
+    Les feuilles du ciné
+  </title>
+
+  <!-- slider stylesheet -->
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+
+  <!-- bootstrap core css -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+
+  <!-- Custom styles for this template -->
+  <link href="css/style.css" rel="stylesheet" />
+  <!-- responsive style -->
+  <link href="css/responsive.css" rel="stylesheet" />
+</head>
+
+<body>
+ <div class="hero_area">
+    <!-- header section strats -->
+    <header class="header_section">
+      <nav class="navbar navbar-expand-lg custom_nav-container ">
+        <a class="navbar-brand" href="index.html">
+          <span>
+            Les feuilles du ciné
+          </span>
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class=""></span>
+        </button>
+
+        <div class="collapse navbar-collapse innerpage_navbar" id="navbarSupportedContent">
+          <ul class="navbar-nav  ">
+            <li class="nav-item ">
+              <a class="nav-link" href="index.html">Accueil <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link" href="shop.html">
+                Analyses
+              </a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="why.html">
+                Chercher
+              </a>
+            </li>
+            <!--<li class="nav-item">
+              <a class="nav-link" href="testimonial.html">
+                Trouver un film/une série
+              </a>
+            </li>-->
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Dico</a>
+            </li>
+          </ul>
+          
+        </div>
+      </nav>
+      <style>
+   
+        .scene {
+          width: 500px;
+          height: 500px;
+          perspective: 1000px; /* crée la profondeur 3D */
+        }
+        .picto {
+          font-size: 100px;
+        }
+        .carte {
+          width: 100%;
+          height: 100%;
+          position: relative;
+          transform-style: preserve-3d;
+          transition: transform 0.6s;
+          cursor: pointer;
+          
+        }
+    
+        .carte.is-flipped {
+          transform: rotateY(180deg);
+        }
+    
+        .face {
+          position: absolute;
+          width: 100%;
+          height: 100%;
+          backface-visibility: hidden; /* cache le verso */
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          font-size: 20px;
+          font-family: "Andale Mono", monospace;
+          border-radius: 10px;
+        }
+    
+        .face.front {
+          background:  #ffd2ec;
+          color: black;
+        }
+    
+        .face.back {
+          background:#ffd2ec;
+          transform: rotateY(180deg);
+          color: rgb(0, 0, 0);
+        }
+        .ligne {
+          display: flex;
+          justify-content: center; /* centre les rectangles */
+          gap: 30px; /* espace entre eux */
+        }
+        .ligne2 {
+          display: flex;
+          justify-content: center; /* centre les rectangles */
+          gap: 30px; /* espace entre eux */
+        }
+        .face.front2 {
+          background:  #e9cef2;
+        }
+        .face.back2 {
+          background: #e9cef2;
+          transform: rotateY(180deg);
+        }
+        .emoji-card {
+          display: inline-block;     /* pour que chaque bloc soit côte à côte */
+          text-align: center;        /* centre le texte */
+          margin: 20px;              /* espace entre les cartes */
+        }
+        .emoji {
+          font-size: 200px;           /* taille de l'emoji */
+          line-height: 1;
+        }
+        .emoji-name {
+          font-size: 16px;           /* taille du texte */
+          color: #333;               /* couleur du texte */
+          margin-top: 5px;           /* petit espace entre emoji et nom */
+        }
+
+      </style>
+    </header>
+          <p>
+        Voir les <a href="#ancre 1">Séries</a>
+      </p>
+<br>
+    <h1>FILMS</h1>
+    <!-- end header section -->
+<br>
+  </div>
+  <!-- end hero area -->
+<div class="ligne">
+    <div class="scene">
+    <div class="carte" id="rectangle1">
+      <div class="face front">
+            <div class="emoji-card">
+            <div class="emoji"> ⛓️</div>  <!-- c'est le numéro de lemoji -->
+            <div class="emoji-name">Prison</div>
+          </div>
+        </div>
+        <div class="face back">
+          <ul>
+            <li>Les évadés</li>
+            <li>Pappilon</li>
+            <li>Evasion</li>
+            <li>La ligne verte</li>
+            <li>Le prisonier d'alcatraz</li> 
+          </ul> 
+        </div>
+      </div>
+    </div>
+
+    <!-- Deuxième rectangle -->
+    <div class="scene">
+      <div class="carte" id="rectangle2">
+        <div class="face front">
+            <div class="emoji-card">
+            <div class="emoji">☄️</div>  <!-- c'est le numéro de lemoji -->
+            <div class="emoji-name">Dystopie</div>
+          </div>          </div>
+          <div class="face back">
+            <ul>
+              <li>Divergente</li>
+              <li>The giver</li>
+              <li>Cahos Walking</li>
+              <li>Les ames vagabondes </li>
+              <li>Survival game</li>    
+              <li>Passengers</li>    
+              <li>Seven sister</li>    
+              <li>Time Out</li>
+              <li>Hunger Game</li>
+              <li>Ready player one</li>
+            </ul>  
+          </div>
+        </div>  
+      </div>
+    <!-- troisième rectangle -->
+    <div class="scene">
+      <div class="carte" id="rectangle3">
+        <div class="face front">
+            <div class="emoji-card">
+            <div class="emoji">🧛‍♀️</div>  <!-- c'est le numéro de lemoji -->
+            <div class="emoji-name">Vampire</div>
+          </div>          </div>
+        <div class="face back">
+          <ul>          
+            <li>L'assistant du vampire        
+            <li> Vampire academy 
+            <li> Twilight
+            <li> Entretien avec un vampire     
+            <li> L'apprentit vampire
+            <li> Dracula
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <br><br>
+  <div class="ligne2">
+    <!-- 4 rectangle -->
+    <div class="scene">
+      <div class="carte" id="rectangle4">
+        <div class="face front">
+            <div class="emoji-card">
+            <div class="emoji">🏫</div>  <!-- c'est le numéro de lemoji -->
+            <div class="emoji-name">Teen</div>
+          </div></div>
+        <div class="face back">
+          <ul>
+            <li>Changement de corps
+            <ul>            
+                <li>Le swap</li>
+                <li>Freaky Friday</li>
+                <li>It’s girl boy thing (1999)</li>
+            </ul>  
+            </li>    
+            <li>Réference de contes
+              <ul>
+                <li>Descendants</li>
+                <li> Avalon High </li>                        
+                <li>Comme Cendrillon</li>
+              </ul>             
+            </li>                 
+            <li>Musical           
+               <ul>
+                <li>High School Musical</li>
+                <li>Descendants</li>
+                <li>Rags</li>
+              </ul>
+            </li>
+            <li>Princesse  
+              <ul>
+                  <li>Princesse malgré elle</li>
+                  <li>Princesse Protection Programme</li>
+              </ul> 
+            </li>  
+          </ul>
+        </div>
+      </div>
+    </div>
+  
+    <!-- 5 rectangle -->
+    <div class="scene">
+      <div class="carte" id="rectangle5">
+        <div class="face front">
+            <div class="emoji-card">
+            <div class="emoji">🦸</div>  <!-- c'est le numéro de lemoji -->
+            <div class="emoji-name">Super héros</div>
+          </div>
+          </div>
+        <div class="face back">      
+          <ul>
+          <li>Marvel <ul>
+                        <li>Spider man</li>
+                        <li>Iron man</li>
+                        <li> Wonder Woman</li>
+                        <li>Blue Beetle</li>
+                        <li>Black Widow</li>
+                      </ul>
+          </li>
+          <li>La mort de l'incroyable Hulk</li>
+          <li>Kick-Ass</li>
+          <li>Super man (1980)</li>
+          </ul>  
+        </div>
+      </div>
+    </div>
+    <!-- 6 rectangle -->
+    <div class="scene">
+      <div class="carte" id="rectangle6">
+        <div class="face front">
+            <div class="emoji-card">
+            <div class="emoji">🤝</div>  <!-- c'est le numéro de lemoji -->
+            <div class="emoji-name">Buddy movie</div>
+          </div></div>
+        <div class="face back">
+          <ul>
+            <li>Policier</li>
+            <ul>
+            <li>Sirènes</li>
+            <li>Hot porsuit</li>
+            </ul>
+
+            <li>Différence de milieu sociales
+              <ul>
+                <li>Ténor</li>
+                <li>Abdel et la comtesse</li>
+                <li>Le brio</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- why section -->
+<br><br><br><br><br>
+<h1 id="ancre 1">SERIES</h1>
+<br>
+  </div>
+  <!-- end hero area -->
+<div class="ligne">
+    <div class="scene">
+    <div class="carte" id="rectangle1a">
+      <div class="face front2">
+            <div class="emoji-card">
+            <div class="emoji">🗼</div>  <!-- c'est le numéro de lemoji -->
+            <div class="emoji-name">Français</div>
+          </div>
+        </div>
+        <div class="face back2">
+          <ul>
+              <li>Les innocents  </li>
+              <li>Le bazar de la charité </li>
+              <li>Osmosis </li>
+              <li>Salade grecque</li>
+              <li>Ils étaient dix</li>
+              <li> Drôle </li>
+              <li> Detox </li>        
+              <li>Plan Coeur </li>
+              <li>Culte</li>
+              <li>Dear you</li>
+              <li>Mixte</li>
+              <li>Nudes</li>
+              <li>En terrasse</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Deuxième rectangle -->
+    <div class="scene">
+      <div class="carte" id="rectangle2a">
+        <div class="face front2">
+                      <div class="emoji-card">
+            <div class="emoji">🧑‍🚒</div>  <!-- c'est le numéro de lemoji -->
+            <div class="emoji-name">Héros du quotidiens - Médecins - Pompiers - Polciers</div>
+          </div>
+        </div>
+          <div class="face back2">
+            <ul>
+              
+            <li>Medecin</li>
+              <ul>
+              <li> Respira              </li>
+              <li> Good doctor               </li>
+              <li> Nina              </li>
+              <li>  Grey's Anatomy   
+              </ul>    
+            <li>Pompier</li>        
+              <ul>
+                <li>9-1-1</li>
+                <li>9-1-1: lone star</li>
+              </ul> 
+            <li>Policier</li>  
+              <ul>
+                <li>Bones</li>
+                <li>Castle</li>
+                <li>Esprits criminels</li>
+                <li>NCIS</li>
+              </ul>
+          </ul>
+
+           
+          </div>
+        </div>  
+      </div>
+    <!-- troisième rectangle -->
+    <div class="scene">
+      <div class="carte" id="rectangle3a">
+        <div class="face front2">
+            <div class="emoji-card">
+            <div class="emoji">😂</div>  <!-- c'est le numéro de lemoji -->
+            <div class="emoji-name">Sitcom</div>
+          </div>
+          </div>
+        <div class="face back2">
+          <ul><br><br><br>
+              <li>             Raising hope 
+              <li>             Malcom  
+              <li>             Middle
+              <li>             Ma famille d'abord 
+              <li>             Brooklyn Nine-Nine 
+              <li>             Friends                               
+          </ul>   
+        </div>
+      </div>
+    </div>
+  </div>
+  <br><br>
+  <div class="ligne2">
+    <!-- 4 rectangle -->
+    <div class="scene">
+      <div class="carte" id="rectangle4a">        
+        <div class="face front2">
+          <div class="emoji-card">
+            <div class="emoji">🌟</div>  <!-- c'est le numéro de lemoji -->
+            <div class="emoji-name">Famous</div>
+          </div>
+        </div>
+        <div class="face back2">
+          <ul>
+              <br><br>
+              <li>La casa del papel</li>
+              <li>Black Mirror</li>
+              <li>Game of Thrones</li>
+              <li>Breaking Bads</li>
+              <li>Prison Break</li>
+
+          </ul>
+        </div>
+      </div>
+    </div>
+  
+    <!-- 5 rectangle -->
+    <div class="scene">
+      <div class="carte" id="rectangle5a">
+        <div class="face front2">
+            <div class="emoji-card">
+            <div class="emoji">🧝</div>  <!-- c'est le numéro de lemoji -->
+            <div class="emoji-name">Créatures mystiques</div>
+          </div>
+        </div>
+        <div class="face back2">      
+          <ul>
+            <li>Personne ne regarde</li>
+            <li>Ange ou démon</li>
+            <li>Shadow hunter</li>
+            <li>Teen Wolf</li>
+            <li>Vampire Diaries</li>
+            <li>Legacies</li>
+            <li>Cursed</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!-- 6 rectangle -->
+    <div class="scene">
+      <div class="carte" id="rectangle6a">
+        <div class="face front2"> 
+          <div class="emoji-card">
+            <div class="emoji">🏫</div>  <!-- c'est le numéro de lemoji -->
+            <div class="emoji-name">Teen</div>
+          </div>
+       </div>
+        <div class="face back2">
+          <ul>
+            <li>Élite 
+            <li>Les grands</li>
+            <li>Mixte</li>
+            <li>Riverdale</li>
+            <li>Skins</li>
+            <li>Roswell</li>
+            <li>Dawson</li>
+            <li>Stranger things</li>
+            <li>AlRawabi School for Girls</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+<br><br><br><br><br><br>
+  <section class="info_section  layout_padding2-top">
+    <div class="social_container">
+    </div>
+    <div class="info_container ">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 col-lg-3">
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <h6>
+              Présenté par El pepe   </h6>
+             <h6>Illustré par Sungann</h6> 
+          
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- footer section -->
+    <footer class=" footer_section">
+      <div class="container">
+        <p>
+          &copy; <span id="displayYear"></span> All Rights Reserved By
+          <a href="https://html.design/">Free Html Templates</a>
+        </p>
+      </div>
+    </footer>
+    <!-- footer section -->
+
+  </section>
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
+  </script>
+  <script src="js/custom.js"></script>
+  
+  <script>
+    // Fonction pour ajouter l'effet à un rectangle
+    function activerRotation(id) {
+      const carte = document.getElementById(id);
+      carte.addEventListener("click", () => {
+        carte.classList.toggle("is-flipped");
+      });
+    }
+
+    // On active la rotation pour les deux rectangles
+    activerRotation("rectangle1");
+    activerRotation("rectangle2");
+    activerRotation("rectangle3");
+    activerRotation("rectangle4");
+    activerRotation("rectangle5");
+    activerRotation("rectangle6");
+    activerRotation("rectangle1a");
+    activerRotation("rectangle2a");
+    activerRotation("rectangle3a");
+    activerRotation("rectangle4a");
+    activerRotation("rectangle5a");
+    activerRotation("rectangle6a");
+  </script>
+
+
+</body>
+
+</html>
